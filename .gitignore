@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Secrets and local settings
+.env
+*.pgpass
+.vscode/
+
+# Database files and dumps (rebuild them from the setup scripts instead)
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# Large data files (link to the source in the README instead)
+data/*.csv
+
+# Python / Jupyter, if you add notebooks
+__pycache__/
+.ipynb_checkpoints/
+
+# Operating system clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs
+*.log
